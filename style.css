@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background-color: black;
+}
+.box1{
+    background-color: white;
+    height: 50px;
+    width: 100px;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+    margin-left: 30px;
+    margin-top: 30px;
+
+}
+.about{
+    color: white;
+    text-align: left;
+    margin-left: 150px;
+    margin-top: -40px;
+    
+    
+}
+h1{
+    text-align: center;
+    font-size: 110px;
+    color: white;
+    margin-top: 30px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.text  {
+    color: white;
+    display: flex;
+    scroll-padding-right: 60px;
+   margin-top: 60PX;
+   height: 10px;
+   
+
+}
+.text p:nth-child(1){
+    margin-left: 30px;
+    margin-right: 80px;
+}
+.text p :nth-child(2){
+    
+    margin-right: 100px;
+
+}
+
+.box{
+    height: 300px;
+    width:   85%;
+    margin-top: 100px;
+    margin-bottom: 500px;
+    background-color: aliceblue;
+    border-top-right-radius: 150px;
+    border-bottom-right-radius: 150px;
+}
+.get{
+    text-align: right;
+    margin-left: 10px;
+    margin-top: 50PX;
+    margin-right: 40px;
+}
+.get a{
+    text-align: left;
+    color: white;
+    margin-right: 20PX;
+    margin-bottom: 10px;
+}
+.link{
+text-align: right;
+margin-right: 10px;
+color: white;
+text-decoration: none;
+margin-top: -30px;
+
+
+
+}
+.link a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+
+    
+}
